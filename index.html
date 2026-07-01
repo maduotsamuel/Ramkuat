@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramkuat &mdash; Trading &amp; Investment, Juba, South Sudan</title>
+<meta name="description" content="Ramkuat is a general trading and investment company headquartered in Juba, South Sudan, operating across construction supply, forex, procurement, ICT, transportation and real estate since 2017.">
+<meta property="og:title" content="Ramkuat — Trading & Investment">
+<meta property="og:description" content="A trusted regional leader in trading and investment, headquartered in Juba, South Sudan since 2017.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.ramkuat.com/">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#13171e;
+    --ink-2:#1b212b;
+    --ink-3:#262e3a;
+    --ivory:#faf6ec;
+    --paper:#f3ede0;
+    --gold:#e8a93c;
+    --gold-deep:#c97a2b;
+    --sunset:#e1572c;
+    --line:rgba(232,169,60,0.22);
+    --text-muted:#6b6357;
+    --radius:2px;
+ --serif:'poppins', Georgia, serif;
+    --sans:'poppins', sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--ivory);
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--gold);color:var(--ink);}
+
+  h1,h2,h3,h4,.display-font{font-family:var(--serif);}
+
+  .eyebrow{
+    font-family:var(--sans);
+    font-size:.72rem;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--gold-deep);
+  }
+  .eyebrow.on-dark{color:var(--gold);}
+
+  a{color:inherit; text-decoration:none;}
+
+  /* ---------- NAVBAR ---------- */
+  .navbar-custom{
+    position:fixed; top:0; left:0; right:0; z-index:1000;
+    background:rgba(19,23,30,0.0);
+    padding:22px 0;
+    transition:all .35s ease;
+    border-bottom:1px solid transparent;
+  }
+  .navbar-custom.scrolled{
+    background:rgba(19,23,30,0.96);
+    backdrop-filter:blur(8px);
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .navbar-custom .brand-mark{display:flex; align-items:center; gap:10px;}
+  .navbar-custom .brand-mark img{height:34px; width:auto;}
+  .navbar-custom .brand-text{
+    font-family:var(--serif); font-weight:600; font-style:italic;
+    font-size:1.25rem; color:var(--ivory); letter-spacing:.02em;
+  }
+  .nav-link-custom{
+    color:rgba(250,246,236,0.78) !important;
+    font-size:.86rem; font-weight:500; letter-spacing:.03em;
+    padding:8px 16px !important;
+    position:relative;
+    transition:color .2s ease;
+  }
+  .nav-link-custom:hover, .nav-link-custom.active{color:var(--gold) !important;}
+  .nav-link-custom.active::after{
+    content:""; position:absolute; left:16px; right:16px; bottom:2px; height:1px; background:var(--gold);
+  }
+  .btn-nav-cta{
+    border:1px solid var(--gold);
+    color:var(--gold) !important;
+    font-size:.82rem;
+    padding:8px 20px !important;
+    border-radius:var(--radius);
+  }
+  .btn-nav-cta:hover{background:var(--gold); color:var(--ink) !important;}
+  .navbar-toggler{border:none; padding:0; z-index:1001;}
+  .navbar-toggler:focus{box-shadow:none;}
+  .navbar-toggler .line{display:block; width:24px; height:2px; background:var(--ivory); margin:5px 0; transition:.3s;}
+
+  @media (max-width: 991.98px){
+    .nav-backdrop{
+      position:fixed; inset:0; background:rgba(13,16,21,0.55);
+      opacity:0; pointer-events:none; transition:opacity .35s ease;
+      z-index:999;
+    }
+    .nav-backdrop.show{opacity:1; pointer-events:auto;}
+    .navbar-collapse{
+      position:fixed;
+      top:0; right:0;
+      width:100%;
+      max-width:340px;
+      height:100vh;
+      background:var(--ink);
+      padding:90px 32px 32px;
+      box-shadow:-12px 0 40px rgba(0,0,0,0.35);
+      transform:translateX(100%);
+      transition:transform .35s ease;
+      overflow-y:auto;
+      z-index:1000;
+    }
+    .navbar-collapse.show{transform:translateX(0);}
+    .navbar-collapse.collapsing{transform:translateX(100%); height:100vh !important;}
+    .navbar-nav{width:100%;}
+    .nav-link-custom{
+      display:block; padding:14px 0 !important; font-size:1rem;
+      border-bottom:1px solid rgba(250,246,236,0.1);
+    }
+    .nav-link-custom.active::after{display:none;}
+    .btn-nav-cta{
+      margin-top:20px; text-align:center; border-radius:var(--radius);
+    }
+    .nav-close{
+      position:absolute; top:26px; right:28px;
+      background:none; border:none; color:var(--ivory);
+      font-size:2rem; line-height:1; padding:0;
+    }
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--ink);
+    color:var(--ivory);
+    overflow:hidden;
+    padding:180px 0 130px;
+    isolation:isolate;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; z-index:-1;
+    width:1100px; height:1100px;
+    right:-420px; top:-360px;
+    border-radius:50%;
+    background: conic-gradient(from 200deg at 50% 50%, transparent 0deg, var(--sunset) 35deg, var(--gold) 95deg, transparent 150deg, transparent 360deg);
+    opacity:.5;
+    filter:blur(2px);
+  }
+  .hero::after{
+    content:"";
+    position:absolute; z-index:-1; inset:0;
+    background:radial-gradient(ellipse at 78% 18%, rgba(232,169,60,0.16), transparent 60%),
+               radial-gradient(ellipse at 10% 90%, rgba(225,87,44,0.10), transparent 55%);
+  }
+  .hero-arc{
+    position:absolute; right:-6%; top:14%; z-index:-1; opacity:.9;
+    width:46vw; max-width:620px;
+  }
+  .badge-since{
+    display:inline-flex; align-items:center; gap:10px;
+    border:1px solid var(--line);
+    padding:7px 16px;
+    font-size:.74rem; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:28px;
+  }
+  .badge-since .dot{width:5px; height:5px; background:var(--gold); border-radius:50%;}
+  .hero h1{
+    font-size:clamp(2.6rem, 5.2vw, 4.6rem);
+    line-height:1.06;
+    font-weight:600;
+    max-width:880px;
+    margin-bottom:26px;
+  }
+  .hero h1 em{font-style:italic; color:var(--gold);}
+  .hero .lead-text{
+    font-size:1.12rem;
+    color:rgba(250,246,236,0.72);
+    max-width:560px;
+    line-height:1.7;
+    margin-bottom:42px;
+  }
+  .btn-gold{
+    background:var(--gold); color:var(--ink); border:1px solid var(--gold);
+    padding:14px 32px; font-size:.86rem; font-weight:600; letter-spacing:.03em;
+    border-radius:var(--radius);
+    transition:all .25s ease;
+    display:inline-block;
+  }
+  .btn-gold:hover{background:transparent; color:var(--gold);}
+  .btn-outline-ivory{
+    border:1px solid rgba(250,246,236,0.35); color:var(--ivory);
+    padding:14px 32px; font-size:.86rem; font-weight:600; letter-spacing:.03em;
+    border-radius:var(--radius);
+    transition:all .25s ease;
+    display:inline-block;
+  }
+  .btn-outline-ivory:hover{border-color:var(--gold); color:var(--gold);}
+
+  .hero-flight{
+    margin-top:90px;
+    display:flex; align-items:center; gap:0;
+    color:rgba(250,246,236,0.45);
+    font-size:.72rem; letter-spacing:.18em; text-transform:uppercase;
+  }
+  .hero-flight svg{height:18px; opacity:.7; margin:0 18px;}
+
+  /* ---------- SECTION SCAFFOLD ---------- */
+  section{padding:120px 0;}
+  .section-light{background:var(--ivory);}
+  .section-paper{background:var(--paper);}
+  .section-dark{background:var(--ink); color:var(--ivory);}
+  .section-head{max-width:680px; margin-bottom:64px;}
+  .section-head h2{
+    font-size:clamp(2rem, 3.4vw, 2.9rem);
+    font-weight:500;
+    line-height:1.18;
+    margin-top:14px;
+  }
+  .rule{
+    width:48px; height:2px; background:var(--gold-deep); margin:18px 0 0;
+  }
+  .rule.on-dark{background:var(--gold);}
+
+  .reveal{opacity:0; transform:translateY(26px); transition:opacity .8s ease, transform .8s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  /* ---------- OVERVIEW ---------- */
+  .overview-figure{
+    border:1px solid rgba(19,23,30,0.1);
+    padding:50px 40px;
+    background:var(--ink);
+    color:var(--ivory);
+    position:relative;
+  }
+  .overview-figure::before{
+    content:""; position:absolute; top:14px; left:14px; right:-14px; bottom:-14px;
+    border:1px solid var(--gold); z-index:-1;
+  }
+  .overview-figure .name-mark{font-family:var(--serif); font-style:italic; font-size:1.6rem; color:var(--gold); margin-bottom:6px;}
+  .overview-figure p{color:rgba(250,246,236,0.72); font-size:.92rem; line-height:1.75;}
+  .meta-row{display:flex; justify-content:space-between; padding:16px 0; border-top:1px solid var(--line); font-size:.84rem;}
+  .meta-row span:first-child{color:rgba(250,246,236,0.5); letter-spacing:.05em;}
+  .meta-row span:last-child{color:var(--gold); font-weight:600;}
+
+  .overview-text p{font-size:1.04rem; line-height:1.85; color:#3a3429; margin-bottom:20px;}
+  .name-explainer{
+    border-left:2px solid var(--gold-deep);
+    padding:18px 24px;
+    background:rgba(232,169,60,0.08);
+    font-style:italic;
+    font-family:var(--serif);
+    font-size:1.05rem;
+    color:#3a3429;
+    margin-top:8px;
+  }
+
+  /* ---------- VISION / MISSION ---------- */
+  .vm-card{
+    padding:48px 40px;
+    height:100%;
+    border:1px solid rgba(19,23,30,0.08);
+    background:#fff;
+    position:relative;
+  }
+  .vm-card .vm-icon{
+    width:46px; height:46px; display:flex; align-items:center; justify-content:center;
+    border:1px solid var(--gold-deep); color:var(--gold-deep); font-size:1.1rem;
+    margin-bottom:26px;
+  }
+  .vm-card.dark{background:var(--ink); color:var(--ivory); border-color:var(--ink);}
+  .vm-card.dark .vm-icon{border-color:var(--gold); color:var(--gold);}
+  .vm-card h3{font-size:1.5rem; font-weight:500; margin-bottom:14px;}
+  .vm-card p{font-size:.97rem; line-height:1.75; color:#544c3e;}
+  .vm-card.dark p{color:rgba(250,246,236,0.72);}
+
+  /* ---------- SECTORS ---------- */
+  .sector-card{
+    background:#fff;
+    border:1px solid rgba(19,23,30,0.08);
+    padding:36px 30px;
+    height:100%;
+    transition:border-color .25s ease, transform .25s ease;
+  }
+  .sector-card:hover{border-color:var(--gold-deep); transform:translateY(-4px);}
+  .sector-num{
+    font-family:var(--serif); font-style:italic; color:var(--gold-deep); font-size:.95rem; margin-bottom:18px; display:block;
+  }
+  .sector-card i{font-size:1.5rem; color:var(--ink); margin-bottom:18px; display:block;}
+  .sector-card h3{font-size:1.18rem; font-weight:600; font-family:var(--sans); margin-bottom:10px;}
+  .sector-card p{font-size:.89rem; color:var(--text-muted); line-height:1.65; margin:0;}
+
+  /* ---------- INVESTMENT FOCUS ---------- */
+  .focus-row{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:30px 0; border-top:1px solid rgba(250,246,236,0.14);
+    flex-wrap:wrap; gap:18px;
+  }
+  .focus-row:last-child{border-bottom:1px solid rgba(250,246,236,0.14);}
+  .focus-row .f-label{display:flex; align-items:baseline; gap:22px;}
+  .focus-row .f-num{font-family:var(--serif); font-style:italic; font-size:1.1rem; color:var(--gold);}
+  .focus-row h3{font-size:1.4rem; font-weight:500; margin:0;}
+  .focus-row p{margin:0; color:rgba(250,246,236,0.55); font-size:.88rem; max-width:340px; text-align:right;}
+  @media (max-width: 767px){ .focus-row p{text-align:left;} }
+
+  /* ---------- VALUES / FLIGHT LINE ---------- */
+  .flight-line-wrap{position:relative; padding-top:10px;}
+  .flight-line-svg{width:100%; height:64px; display:block;}
+  .values-grid{
+    display:grid; grid-template-columns:repeat(5,1fr); gap:0;
+    border-top:1px solid rgba(19,23,30,0.1);
+  }
+  @media (max-width: 991px){ .values-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width: 575px){ .values-grid{grid-template-columns:1fr;} }
+  .value-cell{
+    padding:30px 24px;
+    border-right:1px solid rgba(19,23,30,0.1);
+    border-bottom:1px solid rgba(19,23,30,0.1);
+  }
+  .value-cell:last-child{border-right:none;}
+  .value-cell .v-icon{color:var(--gold-deep); font-size:1.3rem; margin-bottom:16px;}
+  .value-cell h4{font-size:.98rem; font-weight:600; margin-bottom:8px; font-family:var(--sans);}
+  .value-cell p{font-size:.84rem; color:var(--text-muted); line-height:1.6; margin:0;}
+
+  /* ---------- ENGAGEMENT / STATS ---------- */
+  .stat-block{text-align:center; padding:10px;}
+  .stat-num{
+    font-family:var(--serif); font-style:italic; font-weight:600;
+    font-size:clamp(2.4rem, 4vw, 3.4rem);
+    color:var(--gold);
+    line-height:1;
+  }
+  .stat-label{
+    font-size:.76rem; letter-spacing:.14em; text-transform:uppercase;
+    color:rgba(250,246,236,0.55); margin-top:12px;
+  }
+  .advantage-list{list-style:none; padding:0; margin:0;}
+  .advantage-list li{
+    display:flex; gap:16px; padding:20px 0; border-bottom:1px solid rgba(250,246,236,0.12);
+  }
+  .advantage-list li i{color:var(--gold); font-size:1rem; margin-top:3px;}
+  .advantage-list li p{margin:0; color:rgba(250,246,236,0.75); font-size:.95rem; line-height:1.6;}
+  .advantage-list li strong{display:block; color:var(--ivory); font-weight:600; margin-bottom:3px;}
+
+  /* ---------- SUSTAINABILITY / OUTLOOK BANNER ---------- */
+  .outlook-banner{
+    background:linear-gradient(120deg, var(--gold-deep), var(--sunset));
+    color:var(--ink);
+    padding:70px 0;
+  }
+  .outlook-banner h2{font-size:clamp(1.7rem,3vw,2.3rem); font-weight:500; max-width:760px;}
+  .outlook-banner p{font-size:1rem; max-width:640px; opacity:.85;}
+
+  /* ---------- CONTACT ---------- */
+  .contact-wrap{background:#fff; border:1px solid rgba(19,23,30,0.08); padding:0; overflow:hidden;}
+  .contact-info{
+    background:var(--ink); color:var(--ivory); padding:60px 44px; height:100%;
+  }
+  .contact-info h3{font-size:1.5rem; font-weight:500; margin-bottom:18px;}
+  .contact-info p{color:rgba(250,246,236,0.65); font-size:.95rem; line-height:1.75;}
+  .contact-info .c-item{display:flex; gap:16px; align-items:flex-start; margin-top:28px;}
+  .contact-info .c-item i{color:var(--gold); margin-top:3px;}
+  .contact-info .c-item strong{display:block; font-size:.82rem; letter-spacing:.05em; color:rgba(250,246,236,0.5); text-transform:uppercase; margin-bottom:3px;}
+  .contact-form{padding:60px 44px;}
+  .form-control, .form-select{
+    border-radius:0; border:1px solid rgba(19,23,30,0.18);
+    padding:13px 16px; font-size:.92rem;
+    background:transparent;
+  }
+  .form-control:focus, .form-select:focus{
+    border-color:var(--gold-deep); box-shadow:0 0 0 1px var(--gold-deep);
+  }
+  .form-label{font-size:.76rem; letter-spacing:.08em; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px;}
+  .btn-submit{
+    background:var(--ink); color:var(--ivory); border:1px solid var(--ink);
+    padding:14px 36px; font-size:.86rem; font-weight:600; letter-spacing:.03em; border-radius:0;
+    transition:all .25s ease; width:100%;
+  }
+  .btn-submit:hover{background:var(--gold-deep); border-color:var(--gold-deep); color:var(--ink);}
+  #formSuccess{display:none;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink); color:rgba(250,246,236,0.6); padding:70px 0 26px;}
+  footer .f-brand{display:flex; align-items:center; gap:10px; margin-bottom:18px;}
+  footer .f-brand img{height:30px;}
+  footer .f-brand span{font-family:var(--serif); font-style:italic; font-size:1.2rem; color:var(--ivory);}
+  footer p.f-desc{font-size:.88rem; line-height:1.7; max-width:300px; color:rgba(250,246,236,0.5);}
+  footer h5{font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:20px;}
+  footer ul{list-style:none; padding:0; margin:0;}
+  footer ul li{margin-bottom:12px;}
+  footer ul li a{font-size:.88rem; color:rgba(250,246,236,0.6); transition:color .2s;}
+  footer ul li a:hover{color:var(--gold);}
+  .footer-bottom{
+    border-top:1px solid rgba(250,246,236,0.1); margin-top:50px; padding-top:24px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;
+    font-size:.78rem; color:rgba(250,246,236,0.4);
+  }
+
+  /* Skip link */
+  .skip-link{
+    position:absolute; left:-999px; top:0; background:var(--gold); color:var(--ink);
+    padding:10px 18px; z-index:2000; font-size:.85rem;
+  }
+  .skip-link:focus{left:10px; top:10px;}
+
+  :focus-visible{outline:2px solid var(--gold-deep); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important; animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-custom" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-mark" href="#top">
+      <img style="height: 80px;width: auto;" src="ramkuat-logo.png" alt="Ramkuat logo"> <span style="color: white;font-weight: bold;">RAMKUAT</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="line"></span><span class="line"></span><span class="line"></span>
+    </button>
+    <div class="nav-backdrop" id="navBackdrop"></div>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <button type="button" class="nav-close d-lg-none" id="navClose" aria-label="Close menu">&times;</button>
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="index_1.html">Home</a>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#overview">Overview</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#sectors">What We Do</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#investment">Investment</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#values">Values</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#engagement">Why Ramkuat</a></li>
+        <li class="nav-item ms-lg-3"><a class="nav-link nav-link-custom btn-nav-cta" href="#contact">Get In Touch</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <svg class="hero-arc" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M40 250 C 40 110, 180 30, 320 60 C 440 86, 520 180, 500 280 C 480 380, 380 440, 280 410" fill="none" stroke="url(#arcgrad)" stroke-width="2" opacity="0.7"/>
+    <defs>
+      <linearGradient id="arcgrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#e8a93c"/>
+        <stop offset="100%" stop-color="#e1572c"/>
+      </linearGradient>
+    </defs>
+    <g fill="#0d1015" opacity="0.9">
+      <path d="M250 160 l18 -6 l-10 10 l16 4 l-20 2 l8 12 l-16 -8 l-4 14 l-4 -14 l-16 8 l8 -12 l-20 -2 l16 -4 l-10 -10z" transform="scale(0.6) translate(180,80)"/>
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-9">
+        <h1>A focal point where <em>trust</em> and enterprise come together.</h1>
+        <p class="lead-text">Ramkuat is a general trading and investment company headquartered in Juba, connecting markets, supporting infrastructure, and building long-term partnerships across South Sudan and the wider region.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#contact" class="btn-gold">Start a Conversation</a>
+          <a href="#sectors" class="btn-outline-ivory">Explore Our Sectors</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ OVERVIEW ============ -->
+<section class="section-light" id="overview">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 reveal">
+        <div class="eyebrow">Company Overview</div>
+        <h2>Built on the idea of a gathering place for family, for trade, for opportunity.</h2>
+        <div class="rule"></div>
+        <div class="overview-text mt-4">
+          <p>Ramkuat is a general trading and investment company headquartered in Juba, South Sudan. Established in 2017, the company operates across a range of sectors, combining commercial trading activities with long-term investment initiatives.</p>
+          <div class="name-explainer">
+            &ldquo;Ramkuat&rdquo; reflects the idea of a focal point where family and clan enterprise come together representing trust, continuity, and shared economic purpose.
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 offset-lg-1 reveal">
+        <div class="overview-figure">
+          <div class="name-mark">Ramkuat</div>
+          <p>General Trading &amp; Investment Company</p>
+          <div class="meta-row"><span>Headquarters</span><span>Juba, South Sudan</span></div>
+          <div class="meta-row"><span>Founded</span><span>2017</span></div>
+          <div class="meta-row"><span>Core Sectors</span><span>6</span></div>
+          <div class="meta-row"><span>Investment Focus Areas</span><span>4</span></div>
+          <div class="meta-row" style="border-bottom:1px solid var(--line);"><span>Market</span><span>South Sudan &amp; Region</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISION / MISSION ============ -->
+<section class="section-paper">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Vision &amp; Mission</div>
+      <h2>Where we&rsquo;re headed, and how we get there.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6 reveal">
+        <div class="vm-card dark">
+          <div class="vm-icon"><i class="fa-solid fa-compass"></i></div>
+          <h3>Vision</h3>
+          <p>To become a trusted regional leader in trading and investment, contributing to sustainable economic growth in South Sudan and neighboring markets.</p>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="vm-card">
+          <div class="vm-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Mission</h3>
+          <p>To deliver efficient and transparent business solutions by connecting markets, supporting infrastructure, and investing in sectors that strengthen long-term economic stability.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTORS / SERVICES ============ -->
+<section class="section-light" id="sectors">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Business Activities &amp; Services</div>
+      <h2>Six sectors. One disciplined way of doing business.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="sector-card">
+          <span class="sector-num">01</span>
+          <i class="fa-solid fa-helmet-safety"></i>
+          <h3>Construction Supply</h3>
+          <p>Sourcing and supplying materials that support construction and infrastructure projects across South Sudan.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="sector-card">
+          <span class="sector-num">02</span>
+          <i class="fa-solid fa-money-bill-transfer"></i>
+          <h3>Foreign Exchange Trading</h3>
+          <p>Facilitating currency exchange services that support cross-border trade and commercial activity.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="sector-card">
+          <span class="sector-num">03</span>
+          <i class="fa-solid fa-clipboard-list"></i>
+          <h3>Procurement Services</h3>
+          <p>Connecting clients and partners with reliable sourcing and procurement solutions across multiple industries.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="sector-card">
+          <span class="sector-num">04</span>
+          <i class="fa-solid fa-network-wired"></i>
+          <h3>ICT Infrastructure</h3>
+          <p>Building and supporting information and communications technology infrastructure for growing businesses.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="sector-card">
+          <span class="sector-num">05</span>
+          <i class="fa-solid fa-truck"></i>
+          <h3>Transportation</h3>
+          <p>Moving goods and materials efficiently to support trade, construction, and project logistics.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="sector-card">
+          <span class="sector-num">06</span>
+          <i class="fa-solid fa-building"></i>
+          <h3>Real Estate Development</h3>
+          <p>Developing property assets that contribute to long-term value and the growth of local communities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INVESTMENT FOCUS ============ -->
+<section class="section-dark" id="investment">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 reveal">
+        <div class="eyebrow on-dark">Investment Strategy</div>
+        <h2 class="mt-3" style="font-size:clamp(1.9rem,3vw,2.6rem); font-weight:500; line-height:1.2;">Capital deployed with patience, feasibility, and partnership in mind.</h2>
+        <div class="rule on-dark"></div>
+        <p class="mt-4" style="color:rgba(250,246,236,0.65); font-size:1rem; line-height:1.8; max-width:420px;">Ramkuat invests across four focus areas, with a consistent emphasis on long-term returns, careful feasibility assessment, and partnerships that strengthen the broader economy.</p>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="focus-row">
+          <div class="f-label"><span class="f-num">01</span><h3>Real Estate</h3></div>
+          <p>Property development that builds durable, long-term value.</p>
+        </div>
+        <div class="focus-row">
+          <div class="f-label"><span class="f-num">02</span><h3>Energy</h3></div>
+          <p>Investment in energy infrastructure to support economic stability.</p>
+        </div>
+        <div class="focus-row">
+          <div class="f-label"><span class="f-num">03</span><h3>Technology</h3></div>
+          <p>Backing ICT and digital infrastructure for the region's growth.</p>
+        </div>
+        <div class="focus-row">
+          <div class="f-label"><span class="f-num">04</span><h3>Agriculture</h3></div>
+          <p>Strengthening agricultural capacity for sustainable returns.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CORE VALUES ============ -->
+<section class="section-light" id="values">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Core Values</div>
+      <h2>Five commitments that guide every engagement.</h2>
+    </div>
+
+    <div class="flight-line-wrap reveal">
+      <svg class="flight-line-svg" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="32" x2="1000" y2="32" stroke="rgba(19,23,30,0.12)" stroke-width="1" stroke-dasharray="2 8"/>
+        <g fill="#c97a2b">
+          <path d="M90 32 l9 -3 l-5 5 l8 2 l-10 1 l4 6 l-8 -4 l-2 7 l-2 -7 l-8 4 l4 -6 l-10 -1 l8 -2 l-5 -5z"/>
+          <path d="M290 32 l9 -3 l-5 5 l8 2 l-10 1 l4 6 l-8 -4 l-2 7 l-2 -7 l-8 4 l4 -6 l-10 -1 l8 -2 l-5 -5z"/>
+          <path d="M490 32 l9 -3 l-5 5 l8 2 l-10 1 l4 6 l-8 -4 l-2 7 l-2 -7 l-8 4 l4 -6 l-10 -1 l8 -2 l-5 -5z"/>
+          <path d="M690 32 l9 -3 l-5 5 l8 2 l-10 1 l4 6 l-8 -4 l-2 7 l-2 -7 l-8 4 l4 -6 l-10 -1 l8 -2 l-5 -5z"/>
+          <path d="M890 32 l9 -3 l-5 5 l8 2 l-10 1 l4 6 l-8 -4 l-2 7 l-2 -7 l-8 4 l4 -6 l-10 -1 l8 -2 l-5 -5z"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="values-grid reveal">
+      <div class="value-cell">
+        <div class="v-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h4>Integrity &amp; Trust</h4>
+        <p>In all engagements, with partners and clients alike.</p>
+      </div>
+      <div class="value-cell">
+        <div class="v-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h4>Accountability</h4>
+        <p>To partners and stakeholders, at every stage.</p>
+      </div>
+      <div class="value-cell">
+        <div class="v-icon"><i class="fa-solid fa-briefcase"></i></div>
+        <h4>Professional Execution</h4>
+        <p>Of services, delivered with discipline and care.</p>
+      </div>
+      <div class="value-cell">
+        <div class="v-icon"><i class="fa-solid fa-people-group"></i></div>
+        <h4>Respect for Relationships</h4>
+        <p>And the community ties that sustain them.</p>
+      </div>
+      <div class="value-cell">
+        <div class="v-icon"><i class="fa-solid fa-seedling"></i></div>
+        <h4>Sustainable Value</h4>
+        <p>Commitment to creating value that lasts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENGAGEMENT / WHY RAMKUAT ============ -->
+<section class="section-dark" id="engagement">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow on-dark">Why Partner With Ramkuat</div>
+      <h2>A growing presence, built on relationships that hold.</h2>
+    </div>
+
+    <div class="row g-4 mb-5 reveal">
+      <div class="col-6 col-lg-3">
+        <div class="stat-block">
+          <div class="stat-num" data-count="9">0</div>
+          <div class="stat-label">Years in Business</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-block">
+          <div class="stat-num" data-count="6">0</div>
+          <div class="stat-label">Core Sectors</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-block">
+          <div class="stat-num" data-count="4">0</div>
+          <div class="stat-label">Investment Areas</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-block">
+          <div class="stat-num" data-count="1">0</div>
+          <div class="stat-label">Regional Footprint, Growing</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-5">
+      <div class="col-lg-6 reveal">
+        <h3 style="font-size:1.4rem; font-weight:500; margin-bottom:24px;">Market Presence &amp; Competitive Advantage</h3>
+        <ul class="advantage-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <p><strong>Market Presence</strong>Ramkuat operates across South Sudan with growing regional trade engagement.</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-layer-group"></i>
+            <p><strong>Diversified Portfolio</strong>A spread of sectors and investments that balances opportunity with resilience.</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-map-location-dot"></i>
+            <p><strong>Strong Local Expertise</strong>Deep familiarity with the markets, people, and conditions we operate in.</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-handshake-angle"></i>
+            <p><strong>Relationship-Based Operations</strong>Long-term partnerships built on consistency and trust.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="col-lg-6 reveal">
+        <h3 style="font-size:1.4rem; font-weight:500; margin-bottom:24px;">Leadership &amp; Responsible Practice</h3>
+        <ul class="advantage-list">
+          <li>
+            <i class="fa-solid fa-user-tie"></i>
+            <p><strong>Experienced Leadership</strong>Led by an experienced management team focused on accountability and execution.</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-leaf"></i>
+            <p><strong>Ethical &amp; Sustainable Practice</strong>Committed to ethical conduct, responsible sourcing, and community development.</p>
+          </li>
+          <li>
+            <i class="fa-solid fa-chart-line"></i>
+            <p><strong>Forward-Looking Strategy</strong>Focused on expanding investments in infrastructure, energy, and agriculture through strategic partnerships.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUTLOOK BANNER ============ -->
+<div class="outlook-banner">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-4">
+    <div>
+      <div class="eyebrow" style="color:rgba(19,23,30,0.6);">Future Outlook</div>
+      <h2 class="mt-2">Expanding investment in infrastructure, energy, and agriculture &mdash; together with the right partners.</h2>
+    </div>
+    <a href="#contact" class="btn-submit" style="width:auto; background:var(--ink); border-color:var(--ink); white-space:nowrap;">Partner With Us</a>
+  </div>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<section class="section-paper" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Let&rsquo;s start the conversation.</h2>
+    </div>
+
+    <div class="contact-wrap reveal">
+      <div class="row g-0">
+        <div class="col-lg-5">
+          <div class="contact-info">
+            <h3>Ramkuat</h3>
+            <p>General trading and investment company connecting markets and supporting infrastructure across South Sudan and the region.</p>
+            <div class="c-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div><strong>Headquarters</strong>Juba, South Sudan</div>
+            </div>
+            <div class="c-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <div><strong>Operating Since</strong>2017</div>
+            </div>
+            <div class="c-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <div><strong>Sectors</strong>Construction &middot; Forex &middot; Procurement &middot; ICT &middot; Transportation &middot; Real Estate</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="contact-form">
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="fname">Full Name</label>
+                  <input type="text" class="form-control" id="fname" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="femail">Email Address</label>
+                  <input type="email" class="form-control" id="femail" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="fsector">Sector of Interest</label>
+                  <select class="form-select" id="fsector">
+                    <option selected>General Inquiry</option>
+                    <option>Construction Supply</option>
+                    <option>Foreign Exchange</option>
+                    <option>Procurement Services</option>
+                    <option>ICT Infrastructure</option>
+                    <option>Transportation</option>
+                    <option>Real Estate</option>
+                    <option>Investment Partnership</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="fcompany">Company / Organization</label>
+                  <input type="text" class="form-control" id="fcompany">
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="fmsg">Message</label>
+                  <textarea class="form-control" id="fmsg" rows="4" required></textarea>
+                  <div class="invalid-feedback">Please share a brief message.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-submit">Send Message</button>
+                  <div id="formSuccess" class="mt-3" style="color:#3a7a4a; font-size:.9rem;">
+                    <i class="fa-solid fa-circle-check me-2"></i>Thank you &mdash; your message has been received. Our team will follow up shortly.
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="f-brand">
+          <img style="height: 80px;width: auto;" src="ramkuat-logo.png" alt="Ramkuat logo"> <span style="color: white;font-weight: bold;">RAMKUAT</span>
+        </div>
+        <p class="f-desc">A general trading and investment company headquartered in Juba, South Sudan &mdash; connecting markets and investing in sectors that strengthen long-term economic stability.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#values">Core Values</a></li>
+          <li><a href="#engagement">Why Ramkuat</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Sectors</h5>
+        <ul>
+          <li><a href="#sectors">Construction</a></li>
+          <li><a href="#sectors">ICT Infrastructure</a></li>
+          <li><a href="#sectors">Real Estate</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="#contact"><i class="fa-solid fa-location-dot me-2"></i>Juba, South Sudan</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-paper-plane me-2"></i>Send a Message</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Ramkuat. All rights reserved.</span>
+      <span>Privacy Policy &middot; Terms of Service</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Navbar scroll state
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Active link on scroll
+  const sections = document.querySelectorAll('section[id], header[id]');
+  const navLinks = document.querySelectorAll('.nav-link-custom[href^="#"]');
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        navLinks.forEach(l => l.classList.remove('active'));
+        const link = document.querySelector('.nav-link-custom[href="#' + entry.target.id + '"]');
+        if(link) link.classList.add('active');
+      }
+    });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  sections.forEach(s => spy.observe(s));
+
+  // Mobile nav: backdrop + close button
+  const navMenuEl = document.getElementById('navMenu');
+  const navBackdrop = document.getElementById('navBackdrop');
+  const navClose = document.getElementById('navClose');
+  const closeNav = () => {
+    const collapse = bootstrap.Collapse.getInstance(navMenuEl);
+    if(collapse) collapse.hide();
+  };
+  navMenuEl.addEventListener('show.bs.collapse', () => navBackdrop.classList.add('show'));
+  navMenuEl.addEventListener('hide.bs.collapse', () => navBackdrop.classList.remove('show'));
+  navBackdrop.addEventListener('click', closeNav);
+  if(navClose) navClose.addEventListener('click', closeNav);
+
+  // Collapse mobile menu on link click
+  document.querySelectorAll('#navMenu .nav-link-custom').forEach(l => {
+    l.addEventListener('click', () => {
+      closeNav();
+    });
+  });
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.15});
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Counter animation
+  const counters = document.querySelectorAll('.stat-num');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const el = entry.target;
+        const target = parseInt(el.getAttribute('data-count'), 10);
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 40));
+        const tick = () => {
+          current += step;
+          if(current >= target){ el.textContent = target; }
+          else { el.textContent = current; requestAnimationFrame(tick); }
+        };
+        tick();
+        counterObserver.unobserve(el);
+      }
+    });
+  }, {threshold: 0.5});
+  counters.forEach(c => counterObserver.observe(c));
+
+  // Contact form (front-end only validation + success state)
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    e.stopPropagation();
+    if(!form.checkValidity()){
+      form.classList.add('was-validated');
+      return;
+    }
+    document.getElementById('formSuccess').style.display = 'block';
+    form.reset();
+    form.classList.remove('was-validated');
+  });
+</script>
+</body>
+</html>
